@@ -23,6 +23,6 @@ We are also present at stackoverflow,In case you want to ask question on stackov
 
 [setup]:https://github.com/shopizer-ecommerce/shopizer/wiki/Setup
 [forum]:https://groups.google.com/forum/?fromgroups#!forum/shopizer
-[bug]:https://github.com/shopizer-ecommerce/shopizer/issues.
+[bug]:https://github.com/shopizer-ecommerce/shopizer/issues
 [shopizer]:http://stackoverflow.com/questions/tagged/shopizer
 
